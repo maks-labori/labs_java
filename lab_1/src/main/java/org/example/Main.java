@@ -9,7 +9,7 @@ public class Main {
         //1 пункт
         int x = 7, y = 2;
         System.out.println("Сумма: " + math.add(x, y));
-        System.out.println("Разность: " + math.subtrack(x, y));
+        System.out.println("Разность: " + math.subtract(x, y));
         System.out.println("Произведение: " + math.multiply(x, y));
         System.out.println("Частное: " + math.divide(x, y));
 

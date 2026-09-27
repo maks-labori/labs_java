@@ -5,7 +5,7 @@ public class MathOperations {
         return x + y;
     }
 
-    public int subtrack(int x, int y) {
+    public int subtract(int x, int y) {
         return x - y;
     }
 
