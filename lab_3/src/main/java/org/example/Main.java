@@ -41,7 +41,7 @@ public class Main {
 
         System.out.println("9) Приборы Набор (" + cutlery.getCount() + " шт.): " + cutlery.calcPricePackage() + " руб.");
 
-        double packagePrice = ((Packable) steak).calcPricePackage() + ((Packable) mors).calcPricePackage();
+        double packagePrice = ((Packable) steak).calcPricePackage();
         System.out.println("10) Упаковка: " + packagePrice + " руб.");
 
         System.out.println("11) " + (steak.calcPrice() > mors.calcPrice()));
