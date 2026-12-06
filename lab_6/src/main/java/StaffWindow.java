@@ -54,8 +54,8 @@ public class StaffWindow extends JFrame {
         toolPanel.add(button_approve);
         toolPanel.add(button_subtract);
         toolPanel.add(button_reload);
-        button_approve.setEnabled(false);
-        button_subtract.setEnabled(false);
+//        button_approve.setEnabled(false);
+//        button_subtract.setEnabled(false);
         status_bar.setBorder(BorderFactory.createEmptyBorder(4, 8, 4, 8));
         toolPanel.add(status_bar);
         return toolPanel;
@@ -86,8 +86,8 @@ public class StaffWindow extends JFrame {
         box.add(button_change);
         box.add(Box.createVerticalStrut(6));
         box.add(button_delete);
-        button_change.setEnabled(false);
-        button_delete.setEnabled(false);
+//        button_change.setEnabled(false);
+//        button_delete.setEnabled(false);
         JPanel unitePanel = new JPanel(new BorderLayout(10, 10));
         unitePanel.add(buttonPanel, BorderLayout.NORTH);
         unitePanel.add(box, BorderLayout.CENTER);
@@ -130,7 +130,7 @@ public class StaffWindow extends JFrame {
         });
     }
     private void fillForm(Good g) {
-        setSelectionButtons(true);
+//        setSelectionButtons(true);
         field_category.setText(g.getCategory());
         field_supplier.setText(g.getSupplier());
         field_name.setText(g.getTitle());
@@ -143,7 +143,7 @@ public class StaffWindow extends JFrame {
             listModel.clear();
             listModel.addAll(catalog.getAll());
             clearFields();
-            setSelectionButtons(false);
+//            setSelectionButtons(false);
         }
     }
 
@@ -154,12 +154,12 @@ public class StaffWindow extends JFrame {
         field_price.setText("");
     }
 
-    private void setSelectionButtons(boolean enabled) {
-        button_change.setEnabled(enabled);
-        button_delete.setEnabled(enabled);
-        button_approve.setEnabled(enabled);
-        button_subtract.setEnabled(enabled);
-    }
+//    private void setSelectionButtons(boolean enabled) {
+//        button_change.setEnabled(enabled);
+//        button_delete.setEnabled(enabled);
+//        button_approve.setEnabled(enabled);
+//        button_subtract.setEnabled(enabled);
+//    }
     private JLabel status() {
         return label_total;
     }

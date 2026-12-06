@@ -40,7 +40,7 @@ public class Good{
     @Override
     public String toString() {
         String name = String.valueOf(supplier + " - " + title);
-        if(status == GoodStatus.ISSUED){return "[Выдано]" + name;}
+        if(status == GoodStatus.ISSUED){return "[В наличи]" + name;}
         if(status == GoodStatus.WRITTEN_OFF){return  "[Списано]"+name;}
         return name;
     }

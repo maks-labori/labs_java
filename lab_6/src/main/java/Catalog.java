@@ -55,6 +55,9 @@ public class Catalog {
 
     public Result changeGood(int index, String _category, String _supplier, String _title, String _price) {
         Result error = check(_category, _supplier, _title, _price);
+        if(index <= 0 || index >= goodList.size()){
+            throw new IndexOutOfBoundsException("");
+        }
         if (error != null) {
             return error;
         }
@@ -74,6 +77,9 @@ public class Catalog {
     }
 
     public Result setStatusGood(int index, GoodStatus new_status) {
+        if(index <= 0 || index >= goodList.size()){
+            throw new IndexOutOfBoundsException("");
+        }
         Good good = goodList.get(index);
         good.setStatus(new_status);
         return Result.ok("Статус изменён: " + good, good);
